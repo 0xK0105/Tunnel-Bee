@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Tunnel Bee
+GenericName=SSH port forwarder
+Comment=Forward every port of an SSH server to localhost
+Exec=tunnel-bee
+Icon=tunnel-bee
+Terminal=false
+Categories=Network;Development;
+Keywords=ssh;tunnel;port;forward;localhost;
+StartupWMClass=tunnel-bee
